@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# The Empathy Engine – Python dependencies
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Web framework
+flask>=2.3.0
+
+# Emotion / Sentiment Analysis
+vaderSentiment>=3.3.2        # VADER – fast offline sentiment scorer
+
+# Text-to-Speech (offline backend)
+pyttsx3>=2.90                # cross-platform offline TTS (SAPI5 on Windows)
+
+# Text-to-Speech (online backend, optional)
+gtts>=2.3.2                  # Google Text-to-Speech (requires internet)
+
+# Audio post-processing (pitch + volume modulation)
+pydub>=0.25.1                # audio manipulation; needs ffmpeg for MP3 support
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SYSTEM NOTE: pydub requires ffmpeg to process MP3 files.
+#   Windows:  https://www.gyan.dev/ffmpeg/builds/  → add to PATH
+#   macOS:    brew install ffmpeg
+#   Linux:    sudo apt install ffmpeg
+# pyttsx3 on Linux also requires: sudo apt install espeak espeak-ng
+# ─────────────────────────────────────────────────────────────────────────────
